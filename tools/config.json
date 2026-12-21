@@ -1,0 +1,33 @@
+{
+ "n": 3707,
+ "name": "Weeks & Weekdays Clock & Angle Calculator",
+ "function": "works clock math for calendar weeks: decimal hour, hour- and minute-hand angles and the UTC hour from your own offset (no live clock)",
+ "palette": "#34d399",
+ "layout": "grid",
+ "port": 37070,
+ "defaults": [
+  9.0,
+  30.0,
+  -3.0,
+  0.0
+ ],
+ "result": [
+  9.5,
+  285.0,
+  180.0,
+  12.5
+ ],
+ "inputs": [
+  "Hour (0-23, fixed demo: 9)",
+  "Minutes (0-59)",
+  "UTC offset (hours, east +)",
+  "Offset minutes"
+ ],
+ "outputs": [
+  "Decimal hour",
+  "Hour-hand angle (deg)",
+  "Minute-hand angle (deg)",
+  "UTC decimal hour"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"12\" y=\"34\" width=\"96\" height=\"52\" rx=\"8\" fill=\"none\" stroke=\"#34d399\" stroke-width=\"7\"/><path d=\"M26 34 V86 M40 34 V86 M54 34 V86 M68 34 V86 M82 34 V86 M96 34 V86\" stroke=\"#34d399\" stroke-width=\"4\"/><rect x=\"54\" y=\"34\" width=\"14\" height=\"52\" fill=\"#34d399\" opacity=\".85\"/></svg>"
+}
